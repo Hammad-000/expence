@@ -1,16 +1,41 @@
-# React + Vite
+# SpendWise — Personal Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal finance dashboard built with **React** and **Vite** to track your income, expenses, and spending habits in real time.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [https://expence-psi.vercel.app/](https://expence-psi.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![SpendWise Dashboard](./screenshot.png)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+---
+
+## Features
+
+- **Real-Time Balance Overview:** Displays total balance, all-time income, all-time expenses, and total transaction count at a glance.
+- **Spending Progress Bar:** Visual indicator showing the percentage of income spent with alerts when spending exceeds income.
+- **Add Transactions Easily:** Switch between **Expense** and **Income**, add a description, enter an amount in USD, and pick from categories (**Food**, **Transport**, **Shopping**, **Bills**, **Entertainment**, **Other**).
+- **Recent Transactions Feed:** Grouped by date with timestamps, category icons, and color-coded amounts.
+- **Search, Filter & Sort:** Quickly search by description or category, filter by **All / Income / Expense** (with live counts), and sort by **Newest first**.
+- **Demo Mode & Theme Toggle:** Includes a demo user session (`demo@spendwise.app`), dark/light theme switcher, and logout button.[cite: 3]
+
+---
+
+## Tech Stack
+
+- **Frontend:** React + Vite
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
+
+---
+
+## Getting Started
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+   cd your-repo-name
